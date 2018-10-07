@@ -4,10 +4,11 @@ Image Galleries
 
 Description:
 
-Image gallery for PDG Poetry Project
+Requirements for the image gallery of poetry project
 
 Requirements
 
-- working closely with content presentation to see how gallery images are presented
-- researching types of images for poetry project
-- discuss and collaborate with team members on chosen images for gallery
+- Images must be from a public domain 
+- Images must be copyright free 
+- Images must have captions
+- Images must be properly formatted
