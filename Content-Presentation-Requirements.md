@@ -1,6 +1,6 @@
 ## Content Presentation Requirements
 
-
+![Lotus painting illustration](https://i.pinimg.com/736x/d2/98/5b/d2985bd84f2118f58544663675ab8ca5.jpg)
 
 **Description:**
 
