@@ -1,6 +1,6 @@
 Story: As a user, I want to be able to add poems to my favorites list, so that I can view them at any point in time.
 
-Estimated Size: size
+Estimated Size:
 
 Acceptance Criteria:
 
