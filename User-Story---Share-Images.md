@@ -4,5 +4,5 @@ Estimated Size:
 
 Acceptance Criteria:
 
-Users will be able to click a button in the image gallery to share images.
-Users will be able to choose what social media platform to share images.
+* Users will be able to click a button in the image gallery to share images.
+* Users will be able to choose what social media platform to share images.
