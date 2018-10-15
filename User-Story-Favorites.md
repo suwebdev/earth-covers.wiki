@@ -4,5 +4,5 @@ Estimated Size:
 
 Acceptance Criteria:
 
-1. When users click on the add button on the poem they are viewing, a copy of the poem will be added to their favorites page. 
-2. On the poems favorite page, users can remove poems by clicking on the remove poem button.
+* When users click on the add button on the poem they are viewing, a copy of the poem will be added to their favorites page. 
+* On the poems favorite page, users can remove poems by clicking on the remove poem button.
