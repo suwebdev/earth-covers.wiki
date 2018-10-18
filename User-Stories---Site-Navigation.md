@@ -1,6 +1,8 @@
 *User Story 1*<p>
 **Size** - lg(JS)<p>
 "This website was very easy to navigate and I never felt lost.  The design was simple, elegant and very approachable."<p>
+
+
 ***
 
 *User Story 2*<p>
