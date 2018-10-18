@@ -2,9 +2,9 @@
 **Size** - lg(JS)<p>
 "This website was very easy to navigate and I never felt lost.  I would like the site navigation to be easily connected and not complicated.  Having each page link to one another is very important.  The design was simple, elegant and very approachable."<p>
 **Acceptance Criteria**<p>
-*navigation arrows/buttons easily accessible.
-*images to be chosen that emphasize a theme of uniformity, matching the brand of the website/business
-*Site accessibility from each individual page.
+* navigation arrows/buttons easily accessible.
+* images to be chosen that emphasize a theme of uniformity, matching the brand of the website/business
+* Site accessibility from each individual page.
 ***
 
 *User Story 2*<p>
