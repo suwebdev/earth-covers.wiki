@@ -1,7 +1,7 @@
 **Story 1:** 
 As a user, I want to learn more about the Author (or poet) behind each story I read. 
 
-**Size** - to be determined - 
+**Size** - to be determined - md(KS)
 
 **Acceptance criteria:**
 * Headshot of author is a bonus.
