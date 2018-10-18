@@ -14,7 +14,7 @@ As a user, I want to learn more about the Author (or poet) behind each story I r
 **Story 2:**
 As a user, I want to know what are the most popular works by this author. If it's possible to feature a 'best seller' icon, or some kind of categorization, that would be extremely helpful. 
 
-**Size** - to be determined - 
+**Size** - to be determined - md(KS)
 
 **Acceptance criteria:**
 * Underneath the bio will be a 'Popular Titles' header.
