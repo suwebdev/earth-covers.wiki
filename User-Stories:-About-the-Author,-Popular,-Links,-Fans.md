@@ -26,7 +26,7 @@ As a user, I want to know what are the most popular works by this author. If it'
 **Story 3:**
 As a user,  I want to find more poems written by an author I like.
 
-**Size** - to be determined - 
+**Size** - to be determined - md(KS)
 
 **Acceptance criteria:**
 * Underneath the Popular Titles will be a 'More Stories from this Author' header.
@@ -38,7 +38,7 @@ As a user,  I want to find more poems written by an author I like.
 **Story 4:**
 As a user,  I want to show my admiration / appreciation for the author, and maybe discover other fans of the same stories. 
 
-**Size** - to be determined - 
+**Size** - to be determined - sm(KS)
 
 **Acceptance criteria:**
 * Facebook share / Like button
