@@ -2,7 +2,7 @@
 
 **Story:** As a <USER TYPE>, I want to <ACTION>, so that <REASON>.
 
-**Estimated Size:** size
+**Estimated Size:** lg(ks)
 
 **Acceptance Criteria:**
 
