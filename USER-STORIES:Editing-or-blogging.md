@@ -1,6 +1,6 @@
 **Story One**: As a user/ reader, I want to have a URL link available that directs reader to other poems the author has written.
 
-**Estimated Size**: size (Unknown at this time) lg(KS)
+**Estimated Size**: size (Unknown at this time) lg(KS), md(ks)
 
 **Acceptance Criteria**:Ensure that , all poetry has authors and working links
 
@@ -17,7 +17,7 @@
 
 **Story Three**: As an Editor/Publisher, I want to review content before it is published so that I can assure it is optimized with correct grammar and tone.
 
-**Estimated Size**: size (Unknown at this time) md(KS)
+**Estimated Size**: size (Unknown at this time) md(KS),md(ks)
 
 **Acceptance Criteria**: Ensure Publisher/Editor is able to, 
 
@@ -28,7 +28,7 @@
 
 **Story Four**: As a Content Owner, I want to be able to create updates of new poems so that I can provide current literature to customers.
 
-**Estimated Size**: size (Unknown at this time) lg(KS)
+**Estimated Size**: size (Unknown at this time) lg(KS), md(ks)
 
 **Acceptance Criteria**: Ensure the Content Owner is able to, 
 
