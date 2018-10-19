@@ -1,6 +1,6 @@
 Story: As a user, I want to be able view images from the image gallery on any device.
 
-Estimated Size: 
+Estimated Size: md(ks)
 
 Acceptance Criteria:
 
