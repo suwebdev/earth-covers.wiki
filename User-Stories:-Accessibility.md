@@ -1,6 +1,6 @@
 Story 1: As a user, I want to be able to use my accessibility software so that I can navigate the website without a mouse.
 
-Estimated Size: med, md(KS), md(ks), lg(VN),, lg (DF)
+Estimated Size: med, md(KS), md(ks), lg(VN), lg (DF)
 
 Acceptance Criteria:
 
