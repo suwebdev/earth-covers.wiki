@@ -1,6 +1,6 @@
 Story: As a user, I want to be able to add poems to my favorites list, so that I can view them at any time.
 
-Estimated Size:sm(ks), md(VN)
+Estimated Size:sm(ks), md(VN), sm (DF)
 
 Acceptance Criteria:
 
