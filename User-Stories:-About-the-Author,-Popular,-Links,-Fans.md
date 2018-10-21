@@ -1,7 +1,7 @@
 **Story 1:** 
 As a user, I want to learn more about the Author (or poet) behind each story I read. 
 
-**Size** - to be determined - md(KS), md(ks),sm (VN)
+**Size** - to be determined - md(KS), md(ks), sm(VN)
 
 **Acceptance criteria:**
 * Headshot of author is a bonus.
@@ -14,7 +14,7 @@ As a user, I want to learn more about the Author (or poet) behind each story I r
 **Story 2:**
 As a user, I want to know what are the most popular works by this author. If it's possible to feature a 'best seller' icon, or some kind of categorization, that would be extremely helpful. 
 
-**Size** - to be determined - md(KS),md(ks)
+**Size** - to be determined - md(KS),md(ks), md(VN)
 
 **Acceptance criteria:**
 * Underneath the bio will be a 'Popular Titles' header.
@@ -26,7 +26,7 @@ As a user, I want to know what are the most popular works by this author. If it'
 **Story 3:**
 As a user,  I want to find more poems written by an author I like.
 
-**Size** - to be determined - md(KS),md(ks)
+**Size** - to be determined - md(KS),md(ks), sm(VN)
 
 **Acceptance criteria:**
 * Underneath the Popular Titles will be a 'More Stories from this Author' header.
@@ -38,7 +38,7 @@ As a user,  I want to find more poems written by an author I like.
 **Story 4:**
 As a user,  I want to show my admiration / appreciation for the author, and maybe discover other fans of the same stories. 
 
-**Size** - to be determined - sm(KS), md(ks)
+**Size** - to be determined - sm(KS), md(ks), sm(VN)
 
 **Acceptance criteria:**
 * Facebook share / Like button
