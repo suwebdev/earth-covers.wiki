@@ -1,6 +1,6 @@
 Story: As a user, I want to be able to download quality images from the image gallery.
 
-Estimated Size: sm(VN)
+Estimated Size: sm(VN), sm (DF)
 
 Acceptance Criteria:
 
