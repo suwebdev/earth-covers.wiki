@@ -1,6 +1,6 @@
 Story: As a user, I want the option to share images from the image gallery with other people.
 
-Estimated Size: md(KS), md(VN)
+Estimated Size: md(KS), md(VN), sm (DF)
 
 Acceptance Criteria:
 
